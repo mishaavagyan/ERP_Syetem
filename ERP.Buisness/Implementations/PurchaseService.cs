@@ -1,6 +1,7 @@
 ﻿using ERP.Buisness.Abstractions;
 using ERP.Buisness.Models.DTO;
 using ERP.Buisness.Models.DTO.PurchaseDTOs;
+using ERP.Buisness.Models.DTO.SupplierDTOs;
 using ERP.Buisness.Models.ResponseModels;
 using ERP.Data.Abstractions;
 using ERP.Data.Models;

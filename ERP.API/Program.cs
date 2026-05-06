@@ -1,4 +1,5 @@
 
+using ERP.API.Middlewares;
 using ERP.Buisness.Abstractions;
 using ERP.Buisness.Implementations;
 using ERP.Data.Abstractions;
@@ -37,6 +38,7 @@ namespace ERP.API
                 app.UseSwagger();
                 app.UseSwaggerUI();
             }
+            app.UseMiddleware<ExceptionMiddleware>();
 
             app.UseHttpsRedirection();
 
