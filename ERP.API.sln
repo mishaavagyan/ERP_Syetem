@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERP.API", "ERP.API\ERP.API.csproj", "{B95556C9-06C7-4604-9574-AA1C1A1C9ECB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERP.Buisness", "ERP.Buisness\ERP.Buisness.csproj", "{DDC74122-E484-4528-99E1-E7D8E733415E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERP.Data", "ERP.Data\ERP.Data.csproj", "{16EBB923-2C0F-4CDC-8734-D597318C76B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B95556C9-06C7-4604-9574-AA1C1A1C9ECB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B95556C9-06C7-4604-9574-AA1C1A1C9ECB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B95556C9-06C7-4604-9574-AA1C1A1C9ECB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B95556C9-06C7-4604-9574-AA1C1A1C9ECB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDC74122-E484-4528-99E1-E7D8E733415E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDC74122-E484-4528-99E1-E7D8E733415E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDC74122-E484-4528-99E1-E7D8E733415E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDC74122-E484-4528-99E1-E7D8E733415E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16EBB923-2C0F-4CDC-8734-D597318C76B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16EBB923-2C0F-4CDC-8734-D597318C76B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16EBB923-2C0F-4CDC-8734-D597318C76B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16EBB923-2C0F-4CDC-8734-D597318C76B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D0466C67-71C0-418C-9E31-CABD7932603B}
+	EndGlobalSection
+EndGlobal
